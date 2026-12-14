@@ -8,7 +8,7 @@
     source:
       type: git
       url: git@github.com:CardiffUniversityComputationalRobotics/social_nav_benchmark.git
-      version: gz-humble-devel
+      version: jazzy
   default:
     source:
       type: git
